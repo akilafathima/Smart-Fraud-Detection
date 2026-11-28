@@ -1,0 +1,9 @@
+# Problem Statement
+
+Financial fraud has become a major challenge in digital transactions. Fraudulent activities such as unauthorized payments and suspicious transactions can cause financial losses to individuals and organizations.
+
+Traditional transaction monitoring methods may fail to identify unusual transaction patterns quickly and accurately.
+
+Therefore, the Smart Fraud Detection System is developed using Python and Machine Learning to analyze transaction details such as transaction amount, transaction time, location changes, and international transactions.
+
+The system uses the Random Forest Classification algorithm to classify transactions as Legitimate or Fraudulent, helping improve transaction monitoring and security.
